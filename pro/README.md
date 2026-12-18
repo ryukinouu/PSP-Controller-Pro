@@ -26,7 +26,7 @@ A plain `cargo build` here stops with a line that says which of the two to ask f
 
 The program names, the window, the settings and the release files are the same as the base
 version's: Raven Suite puts one in the other's place. The Pro version shows its version as
-"0.5.0 Pro".
+"1.0.0 Pro".
 
 ## Releases
 
