@@ -1,7 +1,7 @@
 # PSP-Controller Pro
 
-Part of PSP-Controller Pro. Copyright (C) 2026 Mahir Hassan. All rights reserved.
-Not covered by the licence of the files outside this folder.
+Part of PSP-Controller Pro. Copyright (C) 2026 Mahir Hassan. Licensed under GPL-3.0-or-later,
+like the rest of the repository (see LICENSE).
 
 This folder is what the Pro version adds to PSP-Controller:
 

@@ -1,5 +1,4 @@
-// Part of PSP-Controller Pro. Copyright (C) 2026 Mahir Hassan. All rights reserved.
-// Not covered by the licence of the files outside this folder.
+// Part of PSP-Controller Pro. Copyright (C) 2026 Mahir Hassan. Licensed under GPL-3.0-or-later (see LICENSE).
 
 //! Raven Suite Pro, as PSP-Controller sees it: whether this PC's entitlement unlocks Downscaling.
 //!

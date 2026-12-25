@@ -1,5 +1,4 @@
-// Part of PSP-Controller Pro. Copyright (C) 2026 Mahir Hassan. All rights reserved.
-// Not covered by the licence of the files outside this folder.
+// Part of PSP-Controller Pro. Copyright (C) 2026 Mahir Hassan. Licensed under GPL-3.0-or-later (see LICENSE).
 
 //! Downscaling (Raven Suite Pro): the area filter, then the small picture is sharpened where it
 //! has strong edges (see `sharpen`). A game drawn at 1920x1080 or 1280x720 is made four or
